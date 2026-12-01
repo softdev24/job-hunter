@@ -1,16 +1,17 @@
-import { createContext, useState } from "react";
+import { createContext, useContext, useState } from "react";
 
 const UserContext = createContext()
 
 export function AppProvider({children}){
     const [user, setUser] = useState({name: 'Atul'})
     return (
-        <UserContext.Provider value={{user}}>
+        <UserContext.Provider value={{data: user}}>
             {children}
         </UserContext.Provider>
     )
 }
 
-function profile(){
-    
+export function useProfile(){
+    const c = useContext(UserContext)
+    return c
 }
