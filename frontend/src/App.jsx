@@ -11,7 +11,8 @@ function App() {
     // <AppProvider>
     //   <Test />
     // </AppProvider>
-    <Test />
+    // <Test />
+    <MyRedux />
   )
 }
 
