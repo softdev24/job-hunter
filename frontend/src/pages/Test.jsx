@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect } from "react"
 import { useSelector, useDispatch } from 'react-redux'
 // import { useProfile } from "../excercises/Context"
 // import useMyHook from "../excercises/MyHook"
+import { increment, decrement, addBy } from "../excercises/MyReduxToolkit"
 
 
 function Test(){
@@ -17,8 +18,13 @@ function Test(){
     //     console.log('useEffect called')
     // }, [])
 
-    const count = useSelector(state=>state.count)
+    // const count = useSelector(state=>state.count)
+    // const dispatch = useDispatch()
+
+
+    const count = useSelector(state=>state.counter.count)
     const dispatch = useDispatch()
+
 
     return (
         // <h1>My name is {data.name}</h1>
@@ -37,8 +43,9 @@ function Test(){
         <>
             <h1>Hello from Test Component</h1>
             <span>Count: {count}</span>
-            <button onClick={()=>dispatch({type: 'DECREASE'})}>-</button> | &nbsp;
-            <button onClick={()=>dispatch({type: 'INCREASE'})}>+</button>
+            <button onClick={()=>dispatch(decrement())}>-</button> | &nbsp;
+            <button onClick={()=>dispatch(increment())}>+</button> | &nbsp;
+            <button onClick={()=>dispatch(addBy(5))}>+5</button>
         </>
     )
 }

@@ -7,7 +7,7 @@ import { Provider } from "react-redux"
 // import UseCallback from './excercises/UseCallback'
 // import { AppProvider, useProfile } from "./excercises/Context"
 import Test from "./pages/Test"
-
+import { store } from './excercises/MyReduxToolkit'
 
 /********************************************/
 // import { createStore } from 'redux'
@@ -16,29 +16,29 @@ import Test from "./pages/Test"
 //     count: 0
 // }
 
-function counterRedux(state={
-    count: 0
-}, action) {
-    switch (action.type) {
-        case 'INCREASE':
-            return {
-                count: state.count + 1
-            }
-        case 'DECREASE':
-            return {
-                count: state.count - 1
-            }
+// function counterRedux(state={
+//     count: 0
+// }, action) {
+//     switch (action.type) {
+//         case 'INCREASE':
+//             return {
+//                 count: state.count + 1
+//             }
+//         case 'DECREASE':
+//             return {
+//                 count: state.count - 1
+//             }
     
-        default:
-            return state
-    }
-}
+//         default:
+//             return state
+//     }
+// }
 
-const store = createStore(counterRedux)
+// const store = createStore(counterRedux)
 
-store.dispatch({type: 'INCREASE'})
-store.dispatch({type: 'INCREASE'})
-store.dispatch({type: 'DECREASE'})
+// store.dispatch({type: 'INCREASE'})
+// store.dispatch({type: 'INCREASE'})
+// store.dispatch({type: 'DECREASE'})
 
 // console.log(store.getState())
 /********************************************/
