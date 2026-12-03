@@ -1,5 +1,5 @@
-import { useEffect, useLayoutEffect } from "react"
-import { createStore } from 'redux'
+// import { useEffect, useLayoutEffect } from "react"
+// import { createStore } from 'redux'
 import { Provider } from "react-redux"
 
 // import CreateResume from './pages/CreateResume'
@@ -42,7 +42,6 @@ import { store } from './excercises/MyReduxToolkit'
 
 // console.log(store.getState())
 /********************************************/
-
 
 function App() {
   return (
