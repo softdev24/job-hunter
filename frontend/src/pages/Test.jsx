@@ -4,7 +4,9 @@
 // import useMyHook from "../excercises/MyHook"
 // import { increment, decrement, addBy } from "../excercises/MyReduxToolkit"
 // import Parent from "../excercises/Parent"
+import { useMemo, useState } from "react"
 import TableList from "../excercises/TableList"
+import TaxCalculator from "../excercises/TaxCalculator"
 
 
 function Test(){
@@ -28,26 +30,44 @@ function Test(){
     // const dispatch = useDispatch()
 
 
-    console.log("A")
+    // console.log("A")
 
-    setTimeout(() => {
-        console.log('B')
-    }, 0);
+    // setTimeout(() => {
+    //     console.log('B')
+    // }, 0);
 
-    Promise.resolve().then(()=>console.log("C"))
+    // Promise.resolve().then(()=>console.log("C"))
 
-    queueMicrotask(()=>console.log("D"))
+    // queueMicrotask(()=>console.log("D"))
 
-    async function test() {
-        console.log("E")
-        await Promise.resolve()
-        console.log("F")
-    }
+    // async function test() {
+    //     console.log("E")
+    //     await Promise.resolve()
+    //     console.log("F")
+    // }
 
-    test()
+    // test()
 
-    console.log("G")
+    // console.log("G")
 
+
+
+    // [1, [2, 3], [4, [5, 6]]]
+
+    // const arr = [1, [2, 3], [4, [5, 6]]]
+    // const stack = [...arr]
+    // const result = []
+
+    // while (stack.length) {
+    //     const item = stack.shift()
+
+    //     if(Array.isArray(item)){
+    //         stack.unshift(...item)
+    //     } else {
+    //         result.push(item)
+    //     }
+    // }
+    // console.log(result)
 
     return (
         // <h1>My name is {data.name}</h1>
@@ -75,9 +95,11 @@ function Test(){
         //     <Parent />
         // </>
 
-        <>
-            <TableList />
-        </>
+        // <>
+        //     <TableList />
+        // </>
+
+        <TaxCalculator />
     )
 }
 
