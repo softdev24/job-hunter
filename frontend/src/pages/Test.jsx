@@ -5,8 +5,11 @@
 // import { increment, decrement, addBy } from "../excercises/MyReduxToolkit"
 // import Parent from "../excercises/Parent"
 import { useMemo, useState } from "react"
+import { ErrorBoundary } from "react-error-boundary"
 import TableList from "../excercises/TableList"
 import TaxCalculator from "../excercises/TaxCalculator"
+import { ToastContainer } from "react-toastify";
+import HandleFallback from "../excercises/HandleFallback"
 
 
 function Test(){
@@ -96,7 +99,10 @@ function Test(){
         // </>
 
         // <>
-        //     <TableList />
+        //     <ToastContainer position="top-right" autoClose={3000} />
+        //     <ErrorBoundary fallback={<HandleFallback />}>
+        //         <TableList />
+        //     </ErrorBoundary>
         // </>
 
         <TaxCalculator />
