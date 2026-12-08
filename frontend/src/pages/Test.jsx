@@ -1,4 +1,4 @@
-// import { useEffect, useLayoutEffect } from "react"
+import { useEffect, useLayoutEffect } from "react"
 // import { useSelector, useDispatch } from 'react-redux'
 // import { useProfile } from "../excercises/Context"
 // import useMyHook from "../excercises/MyHook"
@@ -72,6 +72,25 @@ function Test(){
     // }
     // console.log(result)
 
+    // const [user, setUser] = useState({ name: "Abhishek" });
+    // const updateName = () => {
+    // //   user.name = "John";
+    //   setUser((prev)=>{
+    //     // prev.name = "John"
+    //     // return prev
+
+    //     return {
+    //         ...prev,
+    //         name: 'john'
+    //     }
+    //   });
+    // };
+
+    // const [count, setCount] = useState(0);
+    // useEffect(() => {
+    //   setCount(count + 1);
+    // }, [count]);
+
     return (
         // <h1>My name is {data.name}</h1>
 
@@ -105,7 +124,13 @@ function Test(){
         //     </ErrorBoundary>
         // </>
 
-        <TaxCalculator />
+        // <TaxCalculator />
+
+        <>
+            {/* <button onClick={()=>updateName()}>Click!</button><br />
+            <h1>user: {user.name}</h1> */}
+            <h1>Hello</h1>
+        </>
     )
 }
 
