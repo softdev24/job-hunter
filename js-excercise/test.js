@@ -33,13 +33,11 @@
 // console.log(typeof test())
 
 
-const A = ()=>{
-    return 'Hello World'
-}
-
-const B = ()=>{
-    return 'Hello World'
-}
-
-console.log(A===B)
+// const A = ()=>{
+//     return 'Hello World'
+// }
+// const B = ()=>{
+//     return 'Hello World'
+// }
+// console.log(A===B)
 
